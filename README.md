@@ -1,8 +1,6 @@
-# Purvanchal Flex & Digital Prints — Kushinagar, Uttar Pradesh
+# Flex & Digital Prints
 
-> **Full Stack Production Platform: Node.js Express MVC Backend + MongoDB + Customer Frontend + Workshop Admin Panel**  
-> Business Location: **Near Buddha Post Office, Kasia Road, Kushinagar, Uttar Pradesh 274402, India**  
-> Brand: **Purvanchal Flex & Digital Prints (Kushinagar Flex)**
+> **Full Stack Production Platform: Node.js Express MVC Backend + MongoDB + Customer Frontend + Workshop Admin Panel**
 
 ## 🏃 Complete Step-by-Step Run Guide
 
