@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 min-h-screen overflow-x-hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+/* Custom Scrollbar for Design Studio tools and list */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Fabric canvas wrapper responsiveness */
+.canvas-container {
+  margin: 0 auto !important;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.25);
+  border-radius: 4px;
+}
+
+/* Banner Eyelet Grommets Simulation */
+.banner-simulated-frame {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+.banner-simulated-frame::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #64748b;
+  border: 2px solid #e2e8f0;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.4);
+  z-index: 10;
+}
+.banner-simulated-frame::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #64748b;
+  border: 2px solid #e2e8f0;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.4);
+  z-index: 10;
+}
+
+/* Print grid pattern */
+.bg-grid-pattern {
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 20px 20px;
+}
